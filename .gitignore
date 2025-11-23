@@ -1,0 +1,18 @@
+# Build results
+bin/
+obj/
+*.exe
+*.dll
+
+# Visual Studio
+.vs/
+.vscode/
+*.sln.DotSettings
+
+# User files
+*.user
+*.userprefs
+
+# Misc
+*.zip
+.DS_Store
